@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Humza - Your Friendly Neighborhood Hero</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #000000, #1a1a1a);
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 50px 0;
+            background: url('https://via.placeholder.com/1200x400/000000/ffffff?text=City+Skyline') no-repeat center center;
+            background-size: cover;
+            position: relative;
+        }
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        .logo {
+            position: relative;
+            z-index: 1;
+            font-size: 4em;
+            font-weight: bold;
+            color: #ff0000;
+            text-shadow: 0 0 20px #ff0000, 0 0 40px #ff0000;
+            margin-bottom: 20px;
+        }
+        .hero h1 {
+            position: relative;
+            z-index: 1;
+            font-size: 3em;
+            margin: 0;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px #000000;
+        }
+        .hero p {
+            position: relative;
+            z-index: 1;
+            font-size: 1.5em;
+            color: #ffffff;
+            text-shadow: 1px 1px 2px #000000;
+        }
+        section {
+            padding: 50px 0;
+            border-bottom: 1px solid #333;
+        }
+        section h2 {
+            font-size: 2.5em;
+            color: #ff0000;
+            text-align: center;
+            margin-bottom: 30px;
+            text-shadow: 0 0 10px #ff0000;
+        }
+        .about, .powers, .weaknesses, .roast {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        .powers ul, .weaknesses ul {
+            list-style: none;
+            padding: 0;
+        }
+        .powers li, .weaknesses li {
+            padding: 10px;
+            margin: 10px 0;
+            background: rgba(0, 0, 255, 0.2);
+            border-left: 5px solid #ff0000;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .gallery img {
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        .roast p {
+            font-size: 1.2em;
+            text-align: center;
+            margin: 20px 0;
+            color: #ffffff;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000000;
+            color: #ffffff;
+        }
+        /* Web pattern overlay */
+        .web-pattern {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="1" fill="%23ff0000" opacity="0.1"/></svg>') repeat;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <div class="web-pattern"></div>
+    <header>
+        <div class="container">
+            <div class="logo">SPIDER-HUMZA</div>
+            <div class="hero">
+                <h1>Your Friendly Neighborhood Spider-Humza</h1>
+                <p>Saving the city… when Wi-Fi is available.</p>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2>About the Spider</h2>
+            <div class="about">
+                <p>Humza is a self-declared Avenger who believes he’s the most powerful Spider-Man in the multiverse. Brave, dramatic, slightly overconfident, and always ready for action… after snacks.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="powers">
+        <div class="container">
+            <h2>Super Powers</h2>
+            <div class="powers">
+                <ul>
+                    <li>Web-slinging through responsibilities</li>
+                    <li>Superhuman confidence</li>
+                    <li>Spider-sense that activates only during danger or free food</li>
+                    <li>Master of looking busy while doing nothing</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="weaknesses">
+        <div class="container">
+            <h2>Weaknesses</h2>
+            <div class="weaknesses">
+                <ul>
+                    <li>Early mornings</li>
+                    <li>Chores</li>
+                    <li>Serious conversations</li>
+                    <li>Being told “do it now”</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <img src="https://i.postimg.cc/rwcPd26t/Whats-App-Image-2026-02-04-at-9-46-23-PM.jpg" alt="Spider-Humza Action Pose 1">
+                <img src="https://i.postimg.cc/K8FHKhXn/Whats-App-Image-2026-02-04-at-9-46-24-PM.jpg" alt="Spider-Humza Action Pose 2">
+                <img src="https://i.postimg.cc/L8RbqFdk/Whats-App-Image-2026-02-04-at-9-46-25-PM.jpg" alt="Spider-Humza Action Pose 3">
+                <img src="https://i.postimg.cc/L8RbqFdN/Whats-App-Image-2026-02-04-at-9-46-26-PM.jpg" alt="Spider-Humza Action Pose 4">
+                <img src="https://i.postimg.cc/7ZDWCrvR/Whats-App-Image-2026-02-04-at-9-46-27-PM.jpg" alt="Spider-Humza Action Pose 5">
+                <img src="https://i.postimg.cc/RZ9D3xrT/Whats-App-Image-2026-02-04-at-9-46-27-PM-(1).jpg" alt="Spider-Humza Action Pose 6">
+                <img src="https://i.postimg.cc/0yxB61g3/Whats-App-Image-2026-02-04-at-9-46-28-PM.jpg" alt="Spider-Humza Action Pose 7">
+            </div>
+        </div>
+    </section>
+
+    <section id="roast">
+        <div class="container">
+            <h2>Roast Zone</h2>
+            <div class="roast">
+                <p>“With great power comes great procrastination.”</p>
+                <p>“Saving the world… right after one more episode.”</p>
+                <p>“Avengers called. They said: ‘We’ll text you.’”</p>
+                <p>“Shoots webs, not deadlines.”</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Spider-Humza. All rights reserved. (Or not, we're not lawyers.)</p>
+    </footer>
+
+    <script>
+        const audio = document.getElementById('backgroundMusic');
+
+        // Function to play audio
+        function playAudio() {
+            audio.play().catch(error => {
+                console.log('Autoplay blocked, waiting for user interaction');
+            });
+        }
+
+        // Try to play on page load
+        window.addEventListener('load', playAudio);
+
+        // Play on first user interaction (click, touch, etc.)
+        document.addEventListener('click', function() {
+            if (audio.paused) {
+                playAudio();
+            }
+        }, { once: true }); // Only once
+
+        // Optional: Mute/unmute toggle (you can add a button later if needed)
+        // audio.muted = false;
+    </script>
+</body>
+</html>
